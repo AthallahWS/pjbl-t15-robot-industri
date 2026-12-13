@@ -1,0 +1,11 @@
+Skenario,Jenis,Status,Waktu_s,Lintasan_m,Jarak_Aman_Min_m,Tabrakan,File_Log
+1,Normal,SUCCESS,6.54,9.87,0.314,0,soal2_obstacle_avoidance/logs/skenario_01_SET_A_20261213_222433.csv
+2,Normal,SUCCESS,7.18,8.25,0.415,0,soal2_obstacle_avoidance/logs/skenario_02_SET_A_20261213_222433.csv
+3,Normal,SUCCESS,8.21,8.20,0.317,0,soal2_obstacle_avoidance/logs/skenario_03_SET_A_20261213_222433.csv
+4,Normal,SUCCESS,21.81,18.31,0.216,0,soal2_obstacle_avoidance/logs/skenario_04_SET_A_20261213_222433.csv
+5,Normal,SUCCESS,6.97,8.25,0.543,0,soal2_obstacle_avoidance/logs/skenario_05_SET_A_20261213_222433.csv
+6,Normal,SUCCESS,9.25,11.20,0.162,0,soal2_obstacle_avoidance/logs/skenario_06_SET_A_20261213_222433.csv
+7,Normal,SUCCESS,9.14,12.83,0.143,0,soal2_obstacle_avoidance/logs/skenario_07_SET_A_20261213_222433.csv
+8,Normal,SUCCESS,5.63,8.84,0.623,0,soal2_obstacle_avoidance/logs/skenario_08_SET_A_20261213_222433.csv
+9,U-Trap,TIMEOUT,90.19,11.97,0.208,0,soal2_obstacle_avoidance/logs/skenario_09_SET_A_20261213_222433.csv
+10,U-Trap,SUCCESS,25.95,24.04,0.198,0,soal2_obstacle_avoidance/logs/skenario_10_SET_A_20261213_222433.csv
